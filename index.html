@@ -1,336 +1,195 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>河內慢活之旅 11/28-12/03</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🇻🇳 河內情侶慢活之旅 (11/28 - 12/03)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        :root {
-            --primary: #007AFF; /* iOS Blue */
-            --danger: #FF3B30; /* iOS Red */
-            --bg: #F2F2F7;
-            --card-bg: #FFFFFF;
-            --text-main: #000000;
-            --text-sub: #8E8E93;
+        /* 自定義樣式：確保連結點擊區域清晰 */
+        .link-text {
+            word-break: break-all;
         }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg);
-            margin: 0;
-            padding: 20px;
-            color: var(--text-main);
-            -webkit-font-smoothing: antialiased;
-        }
-
-        .container {
-            max-width: 440px;
-            margin: 0 auto;
-            padding-bottom: 40px;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 24px;
-            margin-top: 10px;
-        }
-
-        h1 {
-            font-size: 28px;
-            font-weight: 700;
-            margin: 0;
-            letter-spacing: -0.5px;
-        }
-
-        .subtitle {
-            color: var(--text-sub);
-            font-size: 14px;
-            margin-top: 6px;
-        }
-
-        .card {
-            background: var(--card-bg);
-            border-radius: 20px;
-            padding: 20px;
-            margin-bottom: 16px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .card-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 16px;
-            padding-bottom: 12px;
-            border-bottom: 1px solid #E5E5EA;
-        }
-
-        .date {
-            font-size: 17px;
-            font-weight: 600;
-            color: var(--danger);
-        }
-
-        .tag {
-            background: #E5E5EA;
-            color: var(--text-sub);
-            font-size: 12px;
-            padding: 4px 10px;
-            border-radius: 12px;
-            font-weight: 500;
-        }
-
-        .time-block {
-            margin-bottom: 18px;
-            padding-left: 14px;
-            border-left: 3px solid var(--primary);
-        }
-
-        .time {
-            font-size: 13px;
-            font-weight: 600;
-            color: var(--primary);
-            margin-bottom: 2px;
-            display: block;
-        }
-
-        .activity {
-            font-size: 16px;
-            font-weight: 600;
-            margin-bottom: 4px;
-        }
-
-        .desc {
-            font-size: 14px;
-            color: #444;
-            line-height: 1.4;
-        }
-
-        .tip {
-            font-size: 13px;
-            color: #666;
-            background: #FFF9F0;
-            padding: 8px;
-            border-radius: 8px;
-            margin-top: 6px;
-        }
-
-        .map-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            background: #E9F0FF;
-            color: var(--primary);
-            text-decoration: none;
-            font-size: 12px;
-            font-weight: 600;
-            padding: 6px 12px;
-            border-radius: 14px;
-            margin-top: 8px;
-            transition: all 0.2s;
-        }
-
-        .map-btn:active {
-            background: #D0E0FF;
-            transform: scale(0.98);
-        }
-
-        .nav-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-            margin-top: 15px;
-        }
-        
-        .full-width {
-            grid-column: span 2;
-        }
-
-        .highlight {
-            color: #FF9500;
-        }
-
     </style>
 </head>
-<body>
+<body class="bg-gray-50 p-4 md:p-8 font-sans">
 
-<div class="container">
-    <header>
-        <h1>HANOI TRIP 🇻🇳</h1>
-        <div class="subtitle">11.28 - 12.03 | 情侶慢活行</div>
-    </header>
-
-    <div class="card">
-        <div class="card-header">
-            <div class="date">Day 1 (11/28 Thu)</div>
-            <div class="tag">抵達</div>
-        </div>
+    <div class="max-w-6xl mx-auto">
         
-        <div class="time-block">
-            <span class="time">19:50</span>
-            <div class="activity">🛬 抵達河內內排機場 (HAN)</div>
-            <div class="desc">預計 20:50 完成入境。搭車前往市區。</div>
-        </div>
+        <header class="mb-8 text-center md:text-left">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-blue-900 mb-2">
+                <span class="mr-2">🇻🇳</span> 河內情侶慢活之旅
+            </h1>
+            <p class="text-lg text-gray-600 font-medium">
+                日期：11/28 (Thu) - 12/03 (Tue)
+            </p>
+        </header>
 
-        <div class="time-block">
-            <span class="time">21:40</span>
-            <div class="activity">🏨 Check-in: Hanoi Grandeur Hotel</div>
-            <div class="desc">位於老城區中心。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Hanoi+Grandeur+Hotel+and+Spa" class="map-btn">📍 導航到飯店</a>
-        </div>
+        <div class="space-y-6 md:space-y-0">
+            
+            <div class="trip-card">
+                <div class="day-header bg-red-600">Day 1 (11/28 Thu)</div>
+                <div class="trip-item">
+                    <div class="time">19:50</div>
+                    <div class="content">🛬 抵達河內內排機場 (HAN)</div>
+                    <div class="notes">宵夜：<span class="font-semibold">Banh Mi 25</span> 或 街邊河粉</div>
+                </div>
+            </div>
 
-        <div class="time-block" style="border-left-color: #8E8E93;">
-            <span class="time">宵夜</span>
-            <div class="activity">🍜 簡單晚餐</div>
-            <div class="desc">推薦飯店附近 Banh Mi 25 或街邊河粉。</div>
-        </div>
+            <div class="trip-card">
+                <div class="day-header bg-yellow-600">Day 2 (11/29 Fri)</div>
+                <div class="trip-item">
+                    <div class="time">12:00</div>
+                    <div class="content">🐟 午餐：Chả Cá Thăng Long</div>
+                    <div class="notes">
+                        <span class="font-semibold text-red-700">米其林必比登</span>，古法煎魚。<br>
+                        <a href="https://maps.app.goo.gl/uX388G4y9Q9Z8g5j9" target="_blank" class="text-blue-600 hover:text-blue-800 underline link-text">Google Map 連結</a>
+                    </div>
+                </div>
+                <div class="trip-item">
+                    <div class="time">19:00</div>
+                    <div class="content">🍽️ 晚餐：A Bản - Mountain Dew</div>
+                    <div class="notes">
+                        北越山區少數民族菜。<br>
+                        <a href="https://maps.app.goo.gl/iX7Q8E7d8eL8pT2N6" target="_blank" class="text-blue-600 hover:text-blue-800 underline link-text">Google Map 連結</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="day-header bg-green-600">Day 3 (11/30 Sat)</div>
+                <div class="trip-item">
+                    <div class="time">08:00-18:00</div>
+                    <div class="content">⛰️ 陸龍灣一日遊</div>
+                    <div class="notes">長安 Tràng An + 臥龍山 Mua Cave</div>
+                </div>
+                <div class="trip-item">
+                    <div class="time">19:30</div>
+                    <div class="content">🥘 晚餐：火車街周邊</div>
+                    <div class="notes">推薦：<span class="font-semibold">Bún Chả Quạt</span> 或 <span class="font-semibold">Phở Gia Truyền</span></div>
+                </div>
+                <div class="trip-item">
+                    <div class="time">21:00</div>
+                    <div class="content">🚂 體驗：火車街 Train Street</div>
+                    <div class="notes">欣賞夜間火車通過</div>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="day-header bg-sky-600">Day 4 (12/01 Sun)</div>
+                <div class="trip-item">
+                    <div class="time">12:30</div>
+                    <div class="content">🍲 午餐：Pho Thin</div>
+                    <div class="notes">
+                        著名的牛肉河粉。<br>
+                        <a href="https://maps.app.goo.gl/3Xz8f7e2s7B8iF4s9" target="_blank" class="text-blue-600 hover:text-blue-800 underline link-text">Google Map 連結</a>
+                    </div>
+                </div>
+                <div class="trip-item">
+                    <div class="time">16:00</div>
+                    <div class="content">🎡 Mega Grand World</div>
+                    <div class="notes">威尼斯運河、貢多拉船、實景大秀</div>
+                </div>
+                <div class="trip-item">
+                    <div class="time">19:30</div>
+                    <div class="content">🍽️ 晚餐：Sente The Flavor of Lotus</div>
+                    <div class="notes">
+                        <span class="font-semibold text-red-700">(頂級蓮花宴)</span>。<br>
+                        <a href="https://maps.app.goo.gl/A2v8qYh4m6yH7QeA7" target="_blank" class="text-blue-600 hover:text-blue-800 underline link-text">Google Map 連結</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="day-header bg-indigo-600">Day 5 (12/02 Mon)</div>
+                <div class="trip-item">
+                    <div class="time">13:00</div>
+                    <div class="content">🌟 午餐：Red Bean Restaurant</div>
+                    <div class="notes">
+                        La Siesta Hotel 內，必點竹筒牛肉。<br>
+                        <a href="https://maps.app.goo.gl/5eW9nJ2R2K4z8L3C8" target="_blank" class="text-blue-600 hover:text-blue-800 underline link-text">Google Map 連結</a>
+                    </div>
+                </div>
+                <div class="trip-item">
+                    <div class="time">19:00</div>
+                    <div class="content">🍽️ 晚餐：Lan Ong Restaurant</div>
+                    <div class="notes">
+                        <span class="font-semibold text-red-700">(法越融合菜)</span>。<br>
+                        <a href="https://maps.app.goo.gl/4Xf6PjZpG6t7d3L7B" target="_blank" class="text-blue-600 hover:text-blue-800 underline link-text">Google Map 連結</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trip-card">
+                <div class="day-header bg-purple-600">Day 6 (12/03 Tue)</div>
+                <div class="trip-item">
+                    <div class="time">08:30</div>
+                    <div class="content">特色早餐</div>
+                    <div class="notes">推薦：<span class="font-semibold">Xôi Yến</span> (糯米飯) 或 <span class="font-semibold">Bún Riêu Cua</span> (蟹肉米線湯)</div>
+                </div>
+                <div class="trip-item">
+                    <div class="time">全天</div>
+                    <div class="content">🛫 準備前往機場</div>
+                    <div class="notes">預留充足時間，享受最後的河內時光</div>
+                </div>
+            </div>
+
+        </div> <footer class="mt-12 pt-6 border-t border-gray-200 text-center text-gray-500 text-sm">
+            <p>© 2025 河內情侶慢活之旅 - 行程安排 by AI Assistant</p>
+        </footer>
     </div>
-
-    <div class="card">
-        <div class="card-header">
-            <div class="date">Day 2 (11/29 Fri)</div>
-            <div class="tag">老城精華</div>
-        </div>
-
-        <div class="time-block">
-            <span class="time">10:30</span>
-            <div class="activity">🛍️ Maison Bagian 香氛</div>
-            <div class="desc">逛香水、二樓看湖景。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Maison+Bagian+74+Hang+Trong" class="map-btn">📍 地圖：P15-16</a>
-        </div>
-
-        <div class="time-block">
-            <span class="time">12:00</span>
-            <div class="activity">🐟 午餐：Chả Cá Thăng Long</div>
-            <div class="desc">米其林必比登。古法煎魚，必加蔥與薄荷。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Cha+Ca+Thang+Long+17+Cha+Ca" class="map-btn">📍 地圖：P5</a>
-        </div>
-
-        <div class="time-block">
-            <span class="time">14:00</span>
-            <div class="activity">☕ 下午茶：Giao Mua Coffee</div>
-            <div class="desc">白色侘寂風，必喝雞蛋咖啡。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Giao+Mua+Coffee+77+Lo+Su" class="map-btn">📍 地圖：P9-11</a>
-        </div>
-
-        <div class="time-block">
-            <span class="time">16:00</span>
-            <div class="activity">💆‍♀️ 按摩：Nowhere Spa</div>
-            <div class="desc">精選 SPA，綠茶/丁香精油 (需預約)。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Nowhere+Spa+40+Cua+Dong" class="map-btn">📍 地圖：P12</a>
-        </div>
-
-        <div class="time-block">
-            <span class="time">19:00</span>
-            <div class="activity">🍽️ 晚餐：Lan Ong Restaurant</div>
-            <div class="desc">法越融合菜。推薦：扇貝、豬肋骨。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Lan+Ong+Restaurant+26+Lan+Ong" class="map-btn">📍 地圖：P2-4</a>
-        </div>
-    </div>
-
-    <div class="card">
-        <div class="card-header">
-            <div class="date">Day 3 (11/30 Sat)</div>
-            <div class="tag">山水與鐵道</div>
-        </div>
-
-        <div class="time-block">
-            <span class="time">08:00 - 18:00</span>
-            <div class="activity">⛰️ 陸龍灣一日遊</div>
-            <div class="desc">Trang An 長安遊船 + Mua Cave 臥龍山。</div>
-            <div class="tip">建議預訂 Limousine 保母車小團。</div>
-        </div>
-
-        <div class="time-block">
-            <span class="time">19:30</span>
-            <div class="activity">🥘 晚餐：A Bản - Mountain Dew</div>
-            <div class="desc">北越山區少數民族菜，風格獨特。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=A+Ban+Mountain+Dew+76+Tran+Phu" class="map-btn">📍 地圖：76 Trần Phú</a>
-        </div>
-
-        <div class="time-block">
-            <span class="time">21:00</span>
-            <div class="activity">🚂 體驗：火車街 Train Street</div>
-            <div class="desc">陳富街段。需由咖啡店老闆帶入。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Hanoi+Train+Street" class="map-btn">📍 地圖：火車街</a>
-        </div>
-    </div>
-
-    <div class="card">
-        <div class="card-header">
-            <div class="date">Day 4 (12/01 Sun)</div>
-            <div class="tag">換宿 & 歐洲城</div>
-        </div>
-
-        <div class="time-block">
-            <span class="time">11:00</span>
-            <div class="activity">🚕 移動換飯店</div>
-            <div class="desc">前往 <strong>The Savile by Harry's</strong> 寄放行李。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=The+Savile+by+Harry's" class="map-btn">📍 導航到新飯店</a>
-        </div>
-
-        <div class="time-block">
-            <span class="time">12:30</span>
-            <div class="activity">🪷 午餐：Sente The Flavour of Lotus</div>
-            <div class="desc">米其林推薦，絕美老宅。必吃蓮藕沙拉。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Sente+The+Flavour+of+Lotus" class="map-btn">📍 地圖：Sente</a>
-        </div>
-
-        <div class="time-block">
-            <span class="time">16:00</span>
-            <div class="activity">🎡 Mega Grand World</div>
-            <div class="desc">車程約 45 分。威尼斯運河、貢多拉船。</div>
-            <div class="tip">留意 21:00 水上實景大秀 The Grand Voyage。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Mega+Grand+World+Hanoi" class="map-btn">📍 地圖：Grand World</a>
-        </div>
-    </div>
-
-    <div class="card">
-        <div class="card-header">
-            <div class="date">Day 5 (12/02 Mon)</div>
-            <div class="tag">採買 & 五星越菜</div>
-        </div>
-
-        <div class="time-block">
-            <span class="time">11:00</span>
-            <div class="activity">🎁 伴手禮：Ra Riêng</div>
-            <div class="desc">手工冰箱貼、筆記本。離飯店近。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Ra+Rieng+7A+Phan+Huy+Chu" class="map-btn">📍 地圖：P13-14</a>
-        </div>
-
-        <div class="time-block">
-            <span class="time">13:00</span>
-            <div class="activity">🌟 午餐：Red Bean Restaurant</div>
-            <div class="desc">La Siesta Hotel 內。必點竹筒牛肉。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Red+Bean+Restaurant+Hanoi" class="map-btn">📍 地圖：Red Bean</a>
-        </div>
-
-        <div class="time-block" style="border-left-color: #8E8E93;">
-            <span class="time">下午</span>
-            <div class="activity">🛒 Lotte Center / 自由漫步</div>
-            <div class="desc">超市買腰果咖啡，或回大教堂拍照。</div>
-        </div>
-    </div>
-
-    <div class="card">
-        <div class="card-header">
-            <div class="date">Day 6 (12/03 Tue)</div>
-            <div class="tag">回程</div>
-        </div>
-        <div class="time-block">
-            <span class="time">10:30</span>
-            <div class="activity">🚕 出發前往機場</div>
-            <div class="desc">預留塞車時間。13:30 起飛。</div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Noi+Bai+International+Airport" class="map-btn">📍 導航：內排機場</a>
-        </div>
-    </div>
-
-    <div style="text-align: center; color: #8E8E93; font-size: 12px; margin-top: 30px;">
-        Have a nice trip! 🇻🇳
-    </div>
-</div>
 
 </body>
+
+<script>
+    // 插入通用 CSS 讓 Mobile 卡片與 Desktop 表格共存
+    const style = document.createElement('style');
+    style.innerHTML = `
+        /* Mobile: Card Layout */
+        .trip-card {
+            @apply bg-white shadow-lg rounded-lg overflow-hidden border border-gray-200 mb-6;
+        }
+        .day-header {
+            @apply text-white p-3 font-bold text-lg;
+        }
+        .trip-item {
+            @apply p-4 border-b border-gray-100 grid grid-cols-1 gap-2;
+        }
+        .time {
+            @apply text-sm text-gray-700 font-semibold;
+        }
+        .content {
+            @apply text-base font-bold text-gray-900;
+        }
+        .notes {
+            @apply text-sm text-gray-600;
+        }
+
+        /* Desktop (md and up): Table Layout */
+        @media (min-width: 768px) {
+            /* 隱藏 Mobile 卡片邊框 */
+            .trip-card {
+                @apply shadow-none rounded-none border-0 mb-0;
+            }
+            .trip-item {
+                /* 4 欄位表格佈局 */
+                @apply grid-cols-4 items-start gap-4 p-3 border-b;
+            }
+            .day-header {
+                /* 重新定義 Table Header 樣式 */
+                @apply col-span-4 text-white p-3 font-bold text-lg rounded-t-lg mt-6;
+            }
+            .time {
+                @apply text-base text-gray-800;
+            }
+            .content {
+                @apply text-base font-medium;
+            }
+            .notes {
+                @apply text-base text-gray-700;
+            }
+        }
+    `;
+    document.head.appendChild(style);
+</script>
 </html>
